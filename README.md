@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0485-max-consecutive-ones) |
+| [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1979-find-greatest-common-divisor-of-array) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0242-valid-anagram) |
+| [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
 | [3842-toggle-light-bulbs](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Counting
 |  |
