@@ -9,27 +9,27 @@ class Solution {
     }
 
     private int findBound(int[] nums, int target, boolean findFirst) {
-        int left = 0;
-        int right = nums.length - 1;
-        int bound = -1;
+        int low = 0;
+        int high = nums.length - 1;
+        int ans = -1;
 
-        while (left <= right) {
-            int mid = left + (right - left) / 2;
+        while (low <= high) {
+            int mid = low + (high - low) / 2;
 
             if (nums[mid] == target) {
-                bound = mid;
+                ans = mid;
                 if (findFirst) {
-                    right = mid - 1;
+                    high = mid - 1; 
                 } else {
-                    left = mid + 1;
+                    low = mid + 1;  
                 }
             } else if (nums[mid] < target) {
-                left = mid + 1;
+                low = mid + 1;
             } else {
-                right = mid - 1;
+                high = mid - 1;
             }
         }
 
-        return bound;
+        return ans;
     }
 }
