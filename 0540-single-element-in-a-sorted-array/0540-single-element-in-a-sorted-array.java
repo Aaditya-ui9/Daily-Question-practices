@@ -5,10 +5,12 @@ class Solution {
 
         while (low < high) {
             int mid = low + (high - low) / 2;
+            if (mid % 2 == 1) {
+                mid--;
+            }
 
-            // Check if mid belongs to a properly aligned pair (even, odd)
-            if (nums[mid] == nums[mid ^ 1]) {
-                low = mid + 1;
+            if (nums[mid] == nums[mid + 1]) {
+                low = mid + 2;
             } else {
                 high = mid;
             }
