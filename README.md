@@ -122,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0148-sort-list) |
+| [0328-odd-even-linked-list](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0328-odd-even-linked-list) |
 ## Binary Search
 |  |
 | ------- |
