@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0144-binary-tree-preorder-traversal) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -215,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0144-binary-tree-preorder-traversal) |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -277,4 +279,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0128-longest-consecutive-sequence) |
+## Design
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
+## Data Stream
+|  |
+| ------- |
+| [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 <!---LeetCode Topics End-->
