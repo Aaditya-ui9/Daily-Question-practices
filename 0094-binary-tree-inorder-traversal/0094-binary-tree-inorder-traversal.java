@@ -1,3 +1,5 @@
+import java.util.*;
+
 /**
  * Definition for a binary tree node.
  * public class TreeNode {
@@ -15,20 +17,17 @@
  */
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> ans = new ArrayList<>();
-
-        inorder(root, ans);
-
-        return ans;
+        List<Integer> result = new ArrayList<>();
+        inorder(root, result);
+        return result;
     }
 
-    private void inorder(TreeNode root, List<Integer> ans) {
-        if (root == null) {
+    private void inorder(TreeNode node, List<Integer> result) {
+        if (node == null) {
             return;
         }
-
-        inorder(root.left, ans);   // Left
-        ans.add(root.val);         // Root
-        inorder(root.right, ans);  // Right
+        inorder(node.left, result);
+        result.add(node.val);
+        inorder(node.right, result);
     }
 }
