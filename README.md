@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0217-contains-duplicate) |
 | [0485-max-consecutive-ones](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0485-max-consecutive-ones) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 ## Simulation
 |  |
 | ------- |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0144-binary-tree-preorder-traversal) |
+| [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 ## Binary Tree
 |  |
 | ------- |
@@ -229,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -288,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 ## Design
 |  |
 | ------- |
