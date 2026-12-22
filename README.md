@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0204-count-primes) |
 | [0217-contains-duplicate](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0217-contains-duplicate) |
+| [0455-assign-cookies](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0141-linked-list-cycle) |
 | [0148-sort-list](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0189-rotate-array) |
+| [0455-assign-cookies](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0455-assign-cookies) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Math
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0242-valid-anagram) |
+| [0455-assign-cookies](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0455-assign-cookies) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3842-toggle-light-bulbs](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/3842-toggle-light-bulbs) |
 ## Merge Sort
@@ -264,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0455-assign-cookies](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0455-assign-cookies) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
@@ -287,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
