@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
 | [0704-binary-search](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0367-valid-perfect-square](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0367-valid-perfect-square) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3766-minimum-operations-to-make-binary-palindrome](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/3766-minimum-operations-to-make-binary-palindrome) |
 ## Enumeration
@@ -273,11 +275,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0003-longest-substring-without-repeating-characters) |
+| [1004-max-consecutive-ones-iii](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
 | ------- |
 | [0560-subarray-sum-equals-k](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0560-subarray-sum-equals-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Counting
 |  |
