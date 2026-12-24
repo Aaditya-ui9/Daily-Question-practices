@@ -219,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0144-binary-tree-preorder-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Depth-First Search
 |  |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0100-same-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0144-binary-tree-preorder-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Breadth-First Search
 |  |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
 ## Heap (Priority Queue)
 |  |
