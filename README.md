@@ -176,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0242-valid-anagram) |
+| [0686-repeated-string-match](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0686-repeated-string-match) |
 | [1021-remove-outermost-parentheses](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1021-remove-outermost-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/1844-replace-all-digits-with-characters) |
 ## Trie
@@ -324,4 +325,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0703-kth-largest-element-in-a-stream) |
+## String Matching
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0686-repeated-string-match) |
+## Z Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0686-repeated-string-match) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0686-repeated-string-match) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0686-repeated-string-match](https://github.com/Aaditya-ui9/Daily-Question-practices/tree/master/0686-repeated-string-match) |
 <!---LeetCode Topics End-->
