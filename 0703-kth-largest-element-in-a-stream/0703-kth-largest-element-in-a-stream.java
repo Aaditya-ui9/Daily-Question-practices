@@ -9,7 +9,10 @@ class KthLargest {
         this.minHeap = new PriorityQueue<>();
 
         for (int num : nums) {
-            add(num);
+            minHeap.offer(num);
+            if (minHeap.size() > k) {
+                minHeap.poll();
+            }
         }
     }
 
